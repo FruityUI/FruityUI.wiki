@@ -20,4 +20,4 @@ class Settings : ISettings {
 
 Within your plugin, create this class, and pass your plugin name to settings constructor.
 
-You load data using core.getSettings(<T>ISettings), and save using core.updateSettings(<T>ISettings)
+You load data using ```core.getSettings(<T>ISettings)```, and save using ```core.updateSettings(<T>ISettings)```
