@@ -1,0 +1,1 @@
+FruityUI Core provides most functionalities that you need to get started. 
