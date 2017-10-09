@@ -5,11 +5,9 @@ Creating plugins should be easy if you're familiar with C#, and WPF components. 
 
 class YourPlugin : IPlugin {
 
-    private string _name = "Plugin Name";
-    private string _description = "";
-
-    public string name { get { return _name; } }
-    public string description { get { return _description; } }
+    public string author { get { return "YourName"; } }
+    public string name { get { return "Plugin Name"; } }
+    public string description { get { return "Description"; } }
 
     // Core functionalities provided by FruityUI
     protected static Core core;
