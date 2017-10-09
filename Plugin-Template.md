@@ -36,13 +36,9 @@ namespace YourPluginNamespace
     class Plugin : IPlugin, IDisposable
     {
 
-        private string _author = "YourName";
-        private string _name = "Plugin Name";
-        private string _description = "Description";
-
-        public string author { get { return _author; } }
-        public string name { get { return _name; } }
-        public string description { get { return _description; } }
+        public string author { get { return "YourName"; } }
+        public string name { get { return "Plugin Name"; } }
+        public string description { get { return "Description"; } }
 
         private Settings settings;
 
